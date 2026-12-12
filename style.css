@@ -8,7 +8,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: #1e1e2e;
+  background: #FFD98A;
   font-family: Arial, sans-serif;
 }
 
@@ -23,7 +23,7 @@ body {
 #ecran {
   margin-bottom: 16px;
   padding: 20px 16px;
-  background: #FFD98A;
+  background: #11111b;
   color: #ffffff;
   font-size: 2.2rem;
   text-align: right;
